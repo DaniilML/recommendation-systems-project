@@ -1,0 +1,28 @@
+# Данные
+data/
+
+# Результаты экспериментов
+results/
+
+# Виртуальные окружения
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+Untitled*.ipynb
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
